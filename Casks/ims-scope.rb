@@ -1,9 +1,9 @@
 cask "ims-scope" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.0.8"
-  sha256 arm:   "f7c2724ef4a4902393f300da1cd479f1f773ceae68130b20362ddbc47a9ad51d",
-         intel: "a6cf1231d025e81b041468c42a63c6427266d3ed1b427c47d63e45dddfd79929"
+  version "2.0.9"
+  sha256 arm:   "6625ed43528a7a67ae3f5586d43c6f9027e779262572698cafe05e30591267e5",
+         intel: "7befb7147cc0e1849af8684fda8932318b9a88a3cf71d62e382b508d81b619bb"
 
   url "https://github.com/Nibamot/ims-scope/releases/download/v#{version}/IMS-Scope-#{version}-macos-#{arch}.dmg"
   name "IMS-Scope"
